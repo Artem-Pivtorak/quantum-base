@@ -5,8 +5,8 @@
   { "title": "premier", "image": "images/adobe-premier.png" },
   { "title": "photoshop", "image": "images/adobe-photoshop.png" },
   { "title": "after-effects", "image": "images/adobe-after-effects.png" },
-  { "title": "info-of-oll", "image": "" },
+  { "title": "info-of-oll", "image": "images/info-of-oll.svg" },
   { "title": "site", "image": "images/online-social-media.png" },
-  { "title": "JS", "image": "" }
+  { "title": "JS", "image": "images/javascript.svg" }
 ]
 
