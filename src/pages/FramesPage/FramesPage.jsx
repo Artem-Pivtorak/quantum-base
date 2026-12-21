@@ -51,7 +51,9 @@ export default function FramesPage() {
 
   // Завантаження розділів і оновлення збереженого списку
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}sections.json`)
+    fetch(`${import.meta.env.BASE_URL}sections.json?cache=${Date.now()}`, {
+      cache: 'no-store',
+    })
       .then(res => {
         if (!res.ok) throw new Error('sections.json not found');
         return res.json();
@@ -65,7 +67,9 @@ export default function FramesPage() {
     // Очищаємо попередні фрейми перед завантаженням нових
     dispatch(clearFrames());
 
-    fetch(`${import.meta.env.BASE_URL}frames-${currentLang}.json`)
+    fetch(`${import.meta.env.BASE_URL}frames-${currentLang}.json?cache=${Date.now()}`, {
+      cache: 'no-store',
+    })
       .then(res => {
         if (!res.ok) throw new Error(`frames-${currentLang}.json not found`);
         return res.json();
