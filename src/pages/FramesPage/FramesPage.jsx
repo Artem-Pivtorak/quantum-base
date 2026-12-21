@@ -1,22 +1,17 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
+import React, { useEffect, useState } from 'react';
+import { useDispatch } from 'react-redux';
 import { useTranslation } from 'react-i18next';
 import Filter from '../../components/Filter/Filter';
 import SectionsSidebar from '../../components/SectionsSidebar/SectionsSidebar';
 import FrameList from '../../components/FrameList/FrameList';
-import { importFrames, clearFrames } from '../../redux/frames/framesSlice'; // додано clearFrames
-import { selectFrames } from '../../redux/frames/framesSlice';
-import { addSection } from '../../redux/sections/sectionsSlice';
-import { selectSections } from '../../redux/sections/sectionsSlice';
+import { importFrames, clearFrames } from '../../redux/frames/framesSlice';
+import { replaceSections } from '../../redux/sections/sectionsSlice';
 import css from './FramesPage.module.css';
 
 export default function FramesPage() {
   const dispatch = useDispatch();
   const { i18n, t } = useTranslation();
-  const frames = useSelector(selectFrames);
-  const sections = useSelector(selectSections);
   const [circles, setCircles] = useState([]);
-  const sectionsLoaded = useRef(false);
   const [currentLang, setCurrentLang] = useState(i18n.language.startsWith('uk') ? 'uk' : 'en');
 
   // Відстежуємо зміну мови
@@ -54,16 +49,16 @@ export default function FramesPage() {
     setCircles(newCircles);
   }, []);
 
-  // Завантаження розділів (один раз)
+  // Завантаження розділів і оновлення збереженого списку
   useEffect(() => {
-    if (sections.length === 0 && !sectionsLoaded.current) {
-      sectionsLoaded.current = true;
-      fetch(`${import.meta.env.BASE_URL}sections.json`)
-        .then(res => res.json())
-        .then(data => data.forEach(section => dispatch(addSection(section))))
-        .catch(err => console.error('Error loading sections:', err));
-    }
-  }, [dispatch, sections.length]);
+    fetch(`${import.meta.env.BASE_URL}sections.json`)
+      .then(res => {
+        if (!res.ok) throw new Error('sections.json not found');
+        return res.json();
+      })
+      .then(data => dispatch(replaceSections(data)))
+      .catch(err => console.error('Error loading sections:', err));
+  }, [dispatch]);
 
   // Завантаження фреймів відповідно до мови
   useEffect(() => {
