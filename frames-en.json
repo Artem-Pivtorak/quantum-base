@@ -182,8 +182,38 @@
 "sectionTitle": "site"
 },
 {
-"title": "JS cript",
-"info": "JavaScript basics\nSyntax is the set of rules and constructs used to write a program. JavaScript is a high-level programming language.\n\nCore concepts\nA statement is an instruction, for example: a = b + 2;. An expression is a construct that evaluates to a value. A literal is a value written directly in the code.\nInclude a script with <script src=\"sc.js\"></script>. The defer attribute waits until HTML parsing is complete before executing the script. 'use strict'; enables strict mode. console.log() prints to the console.\n\nVariables and data types\nA variable stores a value. let allows reassignment; const prevents reassignment of the variable; var is function-scoped rather than block-scoped. camelCase starts with a lowercase word and capitalizes each following word.\nCommon types: number, string, boolean. null is assigned explicitly; undefined usually means no value has been assigned. typeof determines a value's type.\n\nOperators and conversions\nIn 2 + 2, + is the operator and the numbers are operands. Compound assignment: x += y means x = x + y; other forms include -=, *=, /=, %=.\nConcatenation joins strings: \"Hello, \" + name. Explicit conversion: String(5) → \"5\". Implicit conversion: \"5\" + 3 → \"53\". Template string: `Welcome ${name}!`.\nNumber(value) converts a value to a number (Number(true) → 1). Number.parseInt(\"5\", 10) returns the integer 5; Number.parseFloat(\"48.2\") returns 48.2.\n\nObjects, strings, and math\nObjectName.property is a property; ObjectName.method() is a method. String indexes start at 0: text[2] returns the third character. text.length gives the string length.\nString methods: .slice() returns part of a string; .toLowerCase() converts to lowercase; .toUpperCase() converts to uppercase; .includes() searches for a substring; .startsWith() and .endsWith() check the beginning and end; .indexOf() returns the index of a match; .trim() removes whitespace from the ends.\nMath.floor(num) rounds down; Math.ceil(num) rounds up; Math.round(num) rounds to the nearest integer; Math.max() and Math.min() return the largest and smallest value; Math.random() returns a number from 0 inclusive to 1 exclusive. num.toFixed(2) sets the number of decimal places and returns a string.\n\nFunctions and conditionals\nfunction name(x) { body } declares a function with parameter x; name() calls it; return sends a value back.\nif (condition) { code } runs code when the condition is true. else provides an alternative; else if adds another condition. Ternary operator: condition ? valueIfTrue : valueIfFalse.\nswitch (value) { case option: ...; break; default: ...; } selects a branch; break exits the current branch.\n\nLogical operators and loops\n&& (AND) returns the first falsy value or the last value if all are truthy; || (OR) returns the first truthy value or the last value if all are falsy; ! (NOT) reverses a boolean value.\nwhile (condition) { body } repeats while the condition is true. do { body } while (condition); runs the body at least once. for (initialization; condition; step) repeats while the condition is true.\n++ increments and -- decrements by one. Prefix (++value) changes the value before it is used; postfix (value++) changes it after it is used.",
-"sectionTitle": "JS"
+  "title": "JavaScript Basics",
+  "info": "JavaScript is a high-level programming language. Syntax is the set of rules and constructs used to write a program.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Core Concepts and Script Setup",
+  "info": "A statement is an instruction, for example: a = b + 2;. An expression evaluates to a value; a literal is a value written directly in code.\n\nInclude a script with <script src=\"sc.js\"></script>. The defer attribute waits until HTML parsing is complete before executing the script. 'use strict'; enables strict mode. console.log() prints to the console.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Variables and Data Types",
+  "info": "A variable stores a value. let allows reassignment; const prevents reassignment of the variable; var is function-scoped rather than block-scoped. camelCase starts with a lowercase word and capitalizes each following word.\n\nCommon types: number, string, boolean. null is assigned explicitly; undefined usually means no value has been assigned. typeof determines a value's type.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Operators and Conversions",
+  "info": "In 2 + 2, + is the operator and the numbers are operands. Compound assignment: x += y means x = x + y; other forms include -=, *=, /=, %=.\n\nConcatenation joins strings: \"Hello, \" + name. Explicit conversion: String(5) → \"5\". Implicit conversion: \"5\" + 3 → \"53\". Template string: `Welcome ${name}!`.\n\nNumber(value) converts a value to a number (Number(true) → 1). Number.parseInt(\"5\", 10) returns the integer 5; Number.parseFloat(\"48.2\") returns 48.2.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Objects, Strings, and Math",
+  "info": "ObjectName.property is a property; ObjectName.method() is a method. String indexes start at 0: text[2] returns the third character. text.length gives the string length.\n\nString methods: .slice() returns part of a string; .toLowerCase() converts to lowercase; .toUpperCase() converts to uppercase; .includes() searches for a substring; .startsWith() and .endsWith() check the beginning and end; .indexOf() returns the index of a match; .trim() removes whitespace from the ends.\n\nMath.floor(num) rounds down; Math.ceil(num) rounds up; Math.round(num) rounds to the nearest integer; Math.max() and Math.min() return the largest and smallest value; Math.random() returns a number from 0 inclusive to 1 exclusive. num.toFixed(2) sets the number of decimal places and returns a string.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Functions and Conditionals",
+  "info": "function name(x) { body } declares a function with parameter x; name() calls it; return sends a value back.\n\nif (condition) { code } runs code when the condition is true. else provides an alternative; else if adds another condition. Ternary operator: condition ? valueIfTrue : valueIfFalse.\n\nswitch (value) { case option: ...; break; default: ...; } selects a branch; break exits the current branch.",
+  "sectionTitle": "JS"
+},
+{
+  "title": "Logical Operators and Loops",
+  "info": "&& (AND) returns the first falsy value or the last value if all are truthy; || (OR) returns the first truthy value or the last value if all are falsy; ! (NOT) reverses a boolean value.\n\nwhile (condition) { body } repeats while the condition is true. do { body } while (condition); runs the body at least once. for (initialization; condition; step) repeats while the condition is true.\n\n++ increments and -- decrements by one. Prefix (++value) changes the value before it is used; postfix (value++) changes it after it is used.",
+  "sectionTitle": "JS"
 }
 ]
