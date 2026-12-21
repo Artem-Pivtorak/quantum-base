@@ -2,7 +2,11 @@
 import { createSlice, nanoid } from '@reduxjs/toolkit';
 
 const initialState = {
-  items: [], // порожньо, щоб завантажувати з JSON
+  items: [{
+    id: 'js-section',
+    title: 'JS',
+    image: '📁',
+  }],
 };
 
 const sectionsSlice = createSlice({
@@ -10,11 +14,21 @@ const sectionsSlice = createSlice({
   initialState,
   reducers: {
     replaceSections(state, action) {
-      state.items = action.payload.map(({ title, image }) => ({
+      const sections = action.payload.map(({ title, image }) => ({
         id: nanoid(),
         title,
         image: image || '📁',
       }));
+
+      if (!sections.some(section => section.title === 'JS')) {
+        sections.push({
+          id: 'js-section',
+          title: 'JS',
+          image: '📁',
+        });
+      }
+
+      state.items = sections;
     },
     addSection: {
       reducer(state, action) {
