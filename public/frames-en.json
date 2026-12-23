@@ -1,369 +1,557 @@
 [
-{ "title": "IT Google Fonts", "info": "A selection of different fonts that can be connected to the project.", "sectionTitle": "site" },
-{ "title": "IT Modern normalize", "info": "A lightweight CSS reset that aligns styles between browsers and provides a clean base for your own styles.", "sectionTitle": "site" },
-{ "title": "IT Htmlreference.io", "info": "A complete reference for HTML: tags, attributes, usage examples and compatibility notes.", "sectionTitle": "site" },
-{ "title": "IT Neumorphism.io", "info": "A generator of neomorphic effects with ready-made CSS snippets for interface design.", "sectionTitle": "site" },
-{ "title": "IT Icomoon", "info": "A tool for creating and customizing vector icons and font icons.", "sectionTitle": "site" },
-{ "title": "IT relume", "info": "Library ready-made UI blocks and templates for rapid site prototyping.", "sectionTitle": "site" },
-{ "title": "IT Iconscout", "info": "Marketplace of icons, illustrations and vectors with license and download options.", "sectionTitle": "site" },
-{ "title": "IT Iloveimg", "info": "A set of online tools for compressing, resizing and converting images.", "sectionTitle": "site" },
-{ "title": "VSCode Ecsstractor", "info": "Extension for VS Code that helps to automatically extract/export code fragments or resources from a project.", "sectionTitle": "plugins" },
-{ "title": "VSCode Htmltegvrap", "info": "Extension that simplifies working with HTML tags in the editor (quick inserts, wrapping, refactoring).,", "sectionTitle": "plugins" },
-{ "title": "Figma Font Fascia", "info": "Figma plugin that speeds up finding, applying, and replacing fonts in layouts.", "sectionTitle": "plugins" },
-{ "title": "Figma Inspect Styles", "info": "A tool for extracting styles (colors, fonts, padding) from design layouts for handing over to developers.", "sectionTitle": "plugins" },
-{ "title": "AI Chat GPT", "info": "A universal chat assistant based on a large language model for generating text, tips, and quick consultations.", "sectionTitle": "site" },
-{ "title": "AI DeepSeek", "info": "AI tool for semantic search and content analysis that helps find relevant materials.", "sectionTitle": "site" },
-{ "title": "Video/photo runway", "info": "A platform for editing videos and images with AI-based tools (generation, remastering, masks).", "sectionTitle": "site" },
-{ "title": "AI Grok", "info": "A fast AI assistant for answering queries, analyzing data and assisting in development.", "sectionTitle": "site" },
-{ "title": "Video/photo higgsfield", "info": "A set of experimental tools for processing or generating videos and images (demos/experiments).", "sectionTitle": "site" },
-{ "title": "IT Replit", "info": "A platform for quickly creating, editing and running code online.", "sectionTitle": "site" },
-{ "title": "Video/photo Minimax", "info": "A platform for creating and cloning voices using artificial intelligence.", "sectionTitle": "site" },
-{ "title": "IT slack", "info": "A platform for communicating and collaborating in a team.", "sectionTitle": "site" },
-{ "title": "TypingClub", "info": "A platform for learning typing speed and typing skills.", "sectionTitle": "site" },
-{ "title": "Animagraffs", "info": "A platform with interactive animated infographics that clearly explain how complex mechanisms, technologies and processes (engines, space systems, equipment, etc.) work.", "sectionTitle": "site" },
-{ "title": "Video/photo Dehunser", "info": "Film-style video color editing.", "sectionTitle": "plugins" },
-{ "title": "After Effects", "info": "Professional program for creating video effects and animations.", "sectionTitle": "after-effects" },
-{ "title": "Premiere Pro", "info": "Video editing program, a tool with high-quality editing and support for various formats.", "sectionTitle": "premiere" },
-{ "title": "Photoshop", "info": "Image editing program for creating graphics and creating graphics.", "sectionTitle": "photoshop" },
-{"title": "DaVinci Resolve", "info": "Professional software for non-linear video editing, color correction, visual effects creation and post-production. Integrates advanced tools for working with graphics, animation and audio (Fairlight).", "sectionTitle": "davinci"},
-{
-"title": "Blender",
-"info": "A free and open source 3D modeling package that includes tools for animation, rendering, VFX creation, sculpting and simulations. Supports the full cycle of 3D content creation.",
-"sectionTitle": "blender"
-},
-{
-"title": "After Effects GoodbyeGreenScreen",
-"info": "A plug-in based on artificial intelligence for automatic removal and replacement of backgrounds in videos. The latest version (v2.2.26) adds support for NVIDIA 5xxx series and fixes conflicts with other third-party plug-ins. Supports After Effects and Premiere Pro 2022-2025 [citation:1].",
-"sectionTitle": "after-effects"
-},
-{
-"title": "Premiere Pro Mister Horse",
-"info": "An advanced set of tools and plugins for Premiere Pro and After Effects, including over 80 features: audio automation, animation creation, smooth transitions, text and timeline work. Speeds up routine editing tasks.",
-"sectionTitle": "premiere"
-},
-{
-"title": "IT Postman",
-"info": "A platform for testing APIs and working with HTTP requests. Allows you to create, test and document requests to servers, automate checks and manage development environments.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "UIUX Design",
-"info": "A design field that encompasses the design of user interfaces (UI) and user interaction with the product (UX). Includes wireframing, prototyping, usability testing, and design system development.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Video/photo Unreal Engine 5",
-"info": "A game engine from Epic Games used to create photorealistic 3D worlds in film and video games. UE5 offers Nanite (high detail without loss of performance) and Lumen (dynamic global illumination) technologies. In 2026, version 5.8 is expected to be released in June, and the engine's technologies are becoming the standard for the AAA industry [citation:2][citation:5][citation:7].",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "VSCode",
-"info": "A free code editor from Microsoft with support for hundreds of programming languages. It has a built-in terminal, Git integration, a debugger, and a large library of extensions for web development, DevOps, and other areas.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Bitcoin",
-"info": "The first and most capitalized cryptocurrency based on blockchain technology. It is used as a digital asset, a means of saving and a payment instrument independent of central banks.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Intel Core",
-"info": "A line of processors for desktops, laptops and servers. Includes the i3, i5, i7, i9 series and the latest generations (for example, Core Ultra), which determine performance in games, multimedia work and complex calculations.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "AMD",
-"info": "An American manufacturer of processors (Ryzen, EPYC), graphics cards (Radeon) and chips for AI. In October 2025, it entered into agreement with OpenAI to supply chips for data centers, and financial results for 2025 show revenue growth of 35.59% (9.25 billion USD) [citation:3][citation:6].",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Nvidia",
-"info": "A technology company, a leader in the production of graphics processors (GPUs) for games and professional tasks. Also dominates the market of accelerators for artificial intelligence (A100, H100, B200 series) with CUDA architecture.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Oled",
-"info": "A technology for screens based on organic light-emitting diodes, where each pixel emits light independently. Provides perfect black color, high contrast and wide viewing angles. Used in TVs, smartphones and monitors.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Amoled",
-"info": "A type of OLED technology with an active matrix on thin-film transistors (TFT). It is characterized by fast response, energy efficiency and bright colors. It is widely used in mobile devices.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Ips",
-"info": "LCD matrix technology that provides high color accuracy and a stable image at angles up to 178 degrees. Popular in professional monitors for design and video editing due to natural color reproduction.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Video/photo VFX", 
-"info": "Visual Effects (Visual Effects) is the process of creating or modifying images and videos using computer graphics. Includes 3D rendering, compositing, particle simulation (fire, smoke) and adding CGI objects to the frame.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Video/photo CJI",
-"info": "Probably referring to CGI (Computer-Generated Imaginery) — images or videos created entirely by a computer. Used to create fantastic creatures, locations, and special effects that cannot be captured on camera.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Fps",
-"info": "The number of frames per second (Frames Per Second). In video, it determines the smoothness of movement (standards: 24, 30, 60 FPS). In computer games, a high FPS (60+) is critical for fast response and comfort.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Gpu",
-"info": "Graphics processor — a specialized electronic circuit for processing images and video. Responsible for rendering graphics in games, accelerating editing, and with 3D. Also used for machine learning and computing.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Ram",
-"info": "Random Access Memory — temporary storage of data that the system is currently accessing. Affects the speed of programs and the ability to multitask. 16-32 GB or more is recommended for video editing.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Cpu",
-"info": "The central processing unit — the main computing component of the computer. Executes program instructions, controls the operation of all devices and determines the overall speed of the system. Modern CPUs have up to 16-32 cores.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Copilot",
-"info": "A Microsoft AI assistant integrated into Windows and other products. Helps users write code, create texts, answer questions and perform tasks in the system via a chat interface.",
-"sectionTitle": "site"
-},
-{
-"title": "Windows",
-"info": "A family of operating systems from Microsoft, the most common OS for personal computers. The latest versions (Windows 10, 11) support modern games, work programs and cloud services.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Linux",
-"info": "A family of open Unix-like operating systems. Used on servers, supercomputers and in development environments due to its stability, security and freeness. Popular distributions: Ubuntu, Debian, Fedora.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "MaCos",
-"info": "An operating system for Mac computers from Apple. Optimized for working with Apple hardware (M1, M2 chips, M3). Widely used in design, video editing and music production.",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Video/photo Diaphragm",
-"info": "A diaphragm is a mechanism in a camera lens that regulates the amount of light reaching the sensor. It affects the depth of field (background blur) and exposure of the frame. It is indicated by the f number (for example, f/1.8).",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Video/photo Iso",
-"info": "The light sensitivity of the camera sensor. A low value (ISO 100) gives a clear image, a high one (ISO 3200+) allows you to shoot in the dark, but increases digital noise (graininess).",
-"sectionTitle": "info-of-oll"
-},
-{
-"title": "Bandlab",
-"info": "A cloud-based platform for music creation and collaboration between musicians. Offers an online studio, tools for recording, mixing and mastering tracks, as well as a social network for artists.",
-"sectionTitle": "site"
-},
-{
-"title": "Elevenlabs",
-"info": "A platform for speech synthesis based on artificial intelligence. Generates a realistic voice with a given emotionality and intonation. Used for dubbing videos, audiobooks and creating virtual assistants.",
-"sectionTitle": "site"
-},
-{
-"title": "Adobe Podcast",
-"info": "A web service from Adobe to improve the quality of audio recordings. Uses AI to automatically remove noise, normalize volume and enhance voice. Allows you to create podcasts with studio recording quality.",
-"sectionTitle": "site"
-},
-{
-"title": "IT Zeabur",
-"info": "A service for deploying and hosting web applications. Simplifies the process deployment, supports various programming languages ​​and automates infrastructure setup for developers.",
-"sectionTitle": "site"
-},
-{
-"title": "IT Installing git",
-"info": "The process of installing and configuring Git - a distributed version control system. It is used by developers to track code changes, collaborate on projects and store code in repositories (GitHub, GitLab).",
-"sectionTitle": "site"
-},
-{
-  "title": "JavaScript Basics",
-  "info": "JavaScript is a high-level programming language. Syntax is the set of rules and constructs used to write a program.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Core Concepts and Script Setup",
-  "info": "A statement is an instruction, for example: a = b + 2;. An expression evaluates to a value; a literal is a value written directly in code.\n\nInclude a script with <script src=\"sc.js\"></script>. The defer attribute waits until HTML parsing is complete before executing the script. 'use strict'; enables strict mode. console.log() prints to the console.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Variables and Data Types",
-  "info": "A variable stores a value. let allows reassignment; const prevents reassignment of the variable; var is function-scoped rather than block-scoped. camelCase starts with a lowercase word and capitalizes each following word.\n\nCommon types: number, string, boolean. null is assigned explicitly; undefined usually means no value has been assigned. typeof determines a value's type.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Operators and Conversions",
-  "info": "In 2 + 2, + is the operator and the numbers are operands. Compound assignment: x += y means x = x + y; other forms include -=, *=, /=, %=.\n\nConcatenation joins strings: \"Hello, \" + name. Explicit conversion: String(5) → \"5\". Implicit conversion: \"5\" + 3 → \"53\". Template string: `Welcome ${name}!`.\n\nNumber(value) converts a value to a number (Number(true) → 1). Number.parseInt(\"5\", 10) returns the integer 5; Number.parseFloat(\"48.2\") returns 48.2.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Objects, Strings, and Math",
-  "info": "ObjectName.property is a property; ObjectName.method() is a method. String indexes start at 0: text[2] returns the third character. text.length gives the string length.\n\nString methods: .slice() returns part of a string; .toLowerCase() converts to lowercase; .toUpperCase() converts to uppercase; .includes() searches for a substring; .startsWith() and .endsWith() check the beginning and end; .indexOf() returns the index of a match; .trim() removes whitespace from the ends.\n\nMath.floor(num) rounds down; Math.ceil(num) rounds up; Math.round(num) rounds to the nearest integer; Math.max() and Math.min() return the largest and smallest value; Math.random() returns a number from 0 inclusive to 1 exclusive. num.toFixed(2) sets the number of decimal places and returns a string.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Functions and Conditionals",
-  "info": "function name(x) { body } declares a function with parameter x; name() calls it; return sends a value back.\n\nif (condition) { code } runs code when the condition is true. else provides an alternative; else if adds another condition. Ternary operator: condition ? valueIfTrue : valueIfFalse.\n\nswitch (value) { case option: ...; break; default: ...; } selects a branch; break exits the current branch.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "Logical Operators and Loops",
-  "info": "&& (AND) returns the first falsy value or the last value if all are truthy; || (OR) returns the first truthy value or the last value if all are falsy; ! (NOT) reverses a boolean value.\n\nwhile (condition) { body } repeats while the condition is true. do { body } while (condition); runs the body at least once. for (initialization; condition; step) repeats while the condition is true.\n\n++ increments and -- decrements by one. Prefix (++value) changes the value before it is used; postfix (value++) changes it after it is used.",
-  "sectionTitle": "JS"
-},
-{
-  "title": "exit",
-  "info": "Exits the current terminal or shell.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "pwd",
-  "info": "Shows the current location.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "ls",
-  "info": "Lists files and folders.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "cd",
-  "info": "Moves to a specified directory.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "cd ..",
-  "info": "Moves to the previous directory.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "cd ~",
-  "info": "Moves to the home directory.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "clear",
-  "info": "Clears the terminal output.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "cls",
-  "info": "Short form of clear.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "mkdir",
-  "info": "Creates a folder.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "rm",
-  "info": "Deletes a file.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "mv",
-  "info": "Moves or renames a file or folder.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "top",
-  "info": "Shows active processes in real time.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "uptime",
-  "info": "Shows how long the system has been running.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "ssh",
-  "info": "Connects to a remote server.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "ipconfig",
-  "info": "Shows additional network information.",
-  "sectionTitle": "terminal"
-},
-{
-  "title": "GitHub Profile and Private Contributions",
-  "info": "GitHub → Settings → Profile → Public Profile → enable “Include private contributions on my profile” to show private contribution activity on your profile. This does not make private repositories public or grant access to them.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "SSH Key and Authentication",
-  "info": "In Git Bash, create an SSH key: ssh-keygen -t rsa -b 4096 -C \"email@example.com\". Add the public key in GitHub → Settings → SSH and GPG keys.\n\nStart the agent: eval \"$(ssh-agent -s)\"\nAdd the key: ssh-add ~/.ssh/id_rsa",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Getting Started with Git",
-  "info": "git init — initialize a repository in the current folder.\ngit clone <url> — clone a repository.\n\ngit config --global user.name \"Your Name\" — set the commit author name.\ngit config --global user.email \"email@example.com\" — set the commit author email.\ngit config --list — view Git configuration.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Files and .gitignore",
-  "info": "Create a .gitignore file in the project root to exclude files from Git. For Node.js, add:\nnode_modules/\n\ngit status — check file status.\ngit add . — stage all changes; git add <file> — stage one file.\ngit reset <file> — unstage a file without deleting it.\ngit rm <file> — delete a file and stage its removal.\ngit mv <old> <new> — move or rename a file.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Committing and Publishing Changes",
-  "info": "git add . — stage all changes.\ngit commit -m \"Change description\" — create a commit.\ngit commit --amend — modify the latest commit.\ngit push — send commits to the remote repository.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Reviewing History and Updating",
-  "info": "git log — view commit history.\ngit show <commit> — view a commit’s changes.\ngit checkout <commit> — check out a commit in detached HEAD state.\ngit pull origin main — fetch and integrate the latest changes from the main branch.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Working with Branches",
-  "info": "git branch — list local branches.\ngit branch <new-feature> — create a branch.\ngit checkout <new-feature> — switch to a branch.\ngit checkout -b <new-feature> — create a branch and switch to it.\ngit merge <new-feature> — merge new-feature into the current branch.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "Publishing with GitHub Pages",
-  "info": "In the repository, open Settings → Pages. Under Build and deployment, choose Deploy from a branch, then select the main branch and the / (root) folder if the site files are in the repository root. Click Save.",
-  "sectionTitle": "Git & GitHub"
-},
-{
-  "title": "HTML — Markup Language",
-  "info": "HTML (HyperText Markup Language) is a markup language that defines the structure of a web page. An element is commonly written as <name>content</name>.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "Tags, Attributes, and Lists",
-  "info": "<p> — a paragraph of text.\n<h1> — the main page heading; it is typically used once.\n<img src=\"...\"> — an image.\n<ul><li>...</li></ul> — an unordered list.\n<ol><li>...</li></ol> — a numbered list.\n<br> — a line break.\n\nAttributes provide additional element settings, for example src, href, id, or target.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "Semantic Page Structure",
-  "info": "Semantic markup describes the purpose of parts of a page.\n<header> — introductory content for a page or section.\n<nav> — a block of navigation links.\n<main> — the page's primary, unique content.\n<section> — a thematic section of content.\n<footer> — footer content for a page or section.\n<address> — contact information.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "Links, Buttons, and Anchors",
-  "info": "<a href=\"https://example.com\">Link</a> creates a link. target=\"_blank\" opens it in a new tab.\n<a href=\"mailto:email@example.com\"> — a link for composing an email.\n<a href=\"tel:+10000000000\"> — a link for calling a phone number.\n<a href=\"files/guide.pdf\" download> — a link that downloads a file.\n\nAnchor navigation: href=\"#name\" links to an element with id=\"name\".\n<button type=\"button\"> — a button for an action on the page.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "Document, Metadata, and Paths",
-  "info": "<!DOCTYPE html> declares an HTML document.\n<html> contains the whole document.\n<head> contains metadata, for example <meta charset=\"UTF-8\"> for character encoding.\n<body> contains the visible page content.\n\nFile paths: ./ — the current folder; ../ — the parent folder; a path starting with / is relative to the site root.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "DevTools — Developer Tools",
-  "info": "Elements — inspect the DOM and CSS and edit elements and styles.\nSources — inspect page files, set breakpoints, step through code, and review changes.\nConsole — view messages and errors and run JavaScript, including console.log().\nNetwork — inspect requests, load timing, headers, and cookies; you can also check requests in mobile emulation.",
-  "sectionTitle": "HTML / DevTools"
-},
-{
-  "title": "Responsive Design and Performance",
-  "info": "Responsive / Device Toolbar — check how a page looks at different screen sizes and device profiles.\nPerformance — analyze runtime performance and execution time.\nLighthouse — audit performance, accessibility, SEO, and best practices. PWA checks are available in Lighthouse audits when supported by the browser version.",
-  "sectionTitle": "HTML / DevTools"
-}
+  {
+    "title": "IT Google Fonts",
+    "info": "A selection of different fonts that can be connected to the project.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Modern normalize",
+    "info": "A lightweight CSS reset that aligns styles between browsers and provides a clean base for your own styles.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Htmlreference.io",
+    "info": "A complete reference for HTML: tags, attributes, usage examples and compatibility notes.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Neumorphism.io",
+    "info": "A generator of neomorphic effects with ready-made CSS snippets for interface design.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Icomoon",
+    "info": "A tool for creating and customizing vector icons and font icons.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT relume",
+    "info": "Library ready-made UI blocks and templates for rapid site prototyping.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Iconscout",
+    "info": "Marketplace of icons, illustrations and vectors with license and download options.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Iloveimg",
+    "info": "A set of online tools for compressing, resizing and converting images.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "VSCode Ecsstractor",
+    "info": "Extension for VS Code that helps to automatically extract/export code fragments or resources from a project.",
+    "sectionTitle": "plugins"
+  },
+  {
+    "title": "VSCode Htmltegvrap",
+    "info": "Extension that simplifies working with HTML tags in the editor (quick inserts, wrapping, refactoring).,",
+    "sectionTitle": "plugins"
+  },
+  {
+    "title": "Figma Font Fascia",
+    "info": "Figma plugin that speeds up finding, applying, and replacing fonts in layouts.",
+    "sectionTitle": "plugins"
+  },
+  {
+    "title": "Figma Inspect Styles",
+    "info": "A tool for extracting styles (colors, fonts, padding) from design layouts for handing over to developers.",
+    "sectionTitle": "plugins"
+  },
+  {
+    "title": "AI Chat GPT",
+    "info": "A universal chat assistant based on a large language model for generating text, tips, and quick consultations.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "AI DeepSeek",
+    "info": "AI tool for semantic search and content analysis that helps find relevant materials.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Video/photo runway",
+    "info": "A platform for editing videos and images with AI-based tools (generation, remastering, masks).",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "AI Grok",
+    "info": "A fast AI assistant for answering queries, analyzing data and assisting in development.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Video/photo higgsfield",
+    "info": "A set of experimental tools for processing or generating videos and images (demos/experiments).",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Replit",
+    "info": "A platform for quickly creating, editing and running code online.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Video/photo Minimax",
+    "info": "A platform for creating and cloning voices using artificial intelligence.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT slack",
+    "info": "A platform for communicating and collaborating in a team.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "TypingClub",
+    "info": "A platform for learning typing speed and typing skills.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Animagraffs",
+    "info": "A platform with interactive animated infographics that clearly explain how complex mechanisms, technologies and processes (engines, space systems, equipment, etc.) work.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Video/photo Dehunser",
+    "info": "Film-style video color editing.",
+    "sectionTitle": "plugins"
+  },
+  {
+    "title": "After Effects",
+    "info": "Professional program for creating video effects and animations.",
+    "sectionTitle": "after-effects"
+  },
+  {
+    "title": "Premiere Pro",
+    "info": "Video editing program, a tool with high-quality editing and support for various formats.",
+    "sectionTitle": "premiere"
+  },
+  {
+    "title": "Photoshop",
+    "info": "Image editing program for creating graphics and creating graphics.",
+    "sectionTitle": "photoshop"
+  },
+  {
+    "title": "DaVinci Resolve",
+    "info": "Professional software for non-linear video editing, color correction, visual effects creation and post-production. Integrates advanced tools for working with graphics, animation and audio (Fairlight).",
+    "sectionTitle": "davinci"
+  },
+  {
+    "title": "Blender",
+    "info": "A free and open source 3D modeling package that includes tools for animation, rendering, VFX creation, sculpting and simulations. Supports the full cycle of 3D content creation.",
+    "sectionTitle": "blender"
+  },
+  {
+    "title": "After Effects GoodbyeGreenScreen",
+    "info": "A plug-in based on artificial intelligence for automatic removal and replacement of backgrounds in videos. The latest version (v2.2.26) adds support for NVIDIA 5xxx series and fixes conflicts with other third-party plug-ins. Supports After Effects and Premiere Pro 2022-2025 [citation:1].",
+    "sectionTitle": "after-effects"
+  },
+  {
+    "title": "Premiere Pro Mister Horse",
+    "info": "An advanced set of tools and plugins for Premiere Pro and After Effects, including over 80 features: audio automation, animation creation, smooth transitions, text and timeline work. Speeds up routine editing tasks.",
+    "sectionTitle": "premiere"
+  },
+  {
+    "title": "IT Postman",
+    "info": "A platform for testing APIs and working with HTTP requests. Allows you to create, test and document requests to servers, automate checks and manage development environments.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "UIUX Design",
+    "info": "A design field that encompasses the design of user interfaces (UI) and user interaction with the product (UX). Includes wireframing, prototyping, usability testing, and design system development.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Video/photo Unreal Engine 5",
+    "info": "A game engine from Epic Games used to create photorealistic 3D worlds in film and video games. UE5 offers Nanite (high detail without loss of performance) and Lumen (dynamic global illumination) technologies. In 2026, version 5.8 is expected to be released in June, and the engine's technologies are becoming the standard for the AAA industry [citation:2][citation:5][citation:7].",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "VSCode",
+    "info": "A free code editor from Microsoft with support for hundreds of programming languages. It has a built-in terminal, Git integration, a debugger, and a large library of extensions for web development, DevOps, and other areas.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Bitcoin",
+    "info": "The first and most capitalized cryptocurrency based on blockchain technology. It is used as a digital asset, a means of saving and a payment instrument independent of central banks.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Intel Core",
+    "info": "A line of processors for desktops, laptops and servers. Includes the i3, i5, i7, i9 series and the latest generations (for example, Core Ultra), which determine performance in games, multimedia work and complex calculations.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "AMD",
+    "info": "An American manufacturer of processors (Ryzen, EPYC), graphics cards (Radeon) and chips for AI. In October 2025, it entered into agreement with OpenAI to supply chips for data centers, and financial results for 2025 show revenue growth of 35.59% (9.25 billion USD) [citation:3][citation:6].",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Nvidia",
+    "info": "A technology company, a leader in the production of graphics processors (GPUs) for games and professional tasks. Also dominates the market of accelerators for artificial intelligence (A100, H100, B200 series) with CUDA architecture.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Oled",
+    "info": "A technology for screens based on organic light-emitting diodes, where each pixel emits light independently. Provides perfect black color, high contrast and wide viewing angles. Used in TVs, smartphones and monitors.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Amoled",
+    "info": "A type of OLED technology with an active matrix on thin-film transistors (TFT). It is characterized by fast response, energy efficiency and bright colors. It is widely used in mobile devices.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Ips",
+    "info": "LCD matrix technology that provides high color accuracy and a stable image at angles up to 178 degrees. Popular in professional monitors for design and video editing due to natural color reproduction.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Video/photo VFX",
+    "info": "Visual Effects (Visual Effects) is the process of creating or modifying images and videos using computer graphics. Includes 3D rendering, compositing, particle simulation (fire, smoke) and adding CGI objects to the frame.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Video/photo CJI",
+    "info": "Probably referring to CGI (Computer-Generated Imaginery) — images or videos created entirely by a computer. Used to create fantastic creatures, locations, and special effects that cannot be captured on camera.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Fps",
+    "info": "The number of frames per second (Frames Per Second). In video, it determines the smoothness of movement (standards: 24, 30, 60 FPS). In computer games, a high FPS (60+) is critical for fast response and comfort.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Gpu",
+    "info": "Graphics processor — a specialized electronic circuit for processing images and video. Responsible for rendering graphics in games, accelerating editing, and with 3D. Also used for machine learning and computing.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Ram",
+    "info": "Random Access Memory — temporary storage of data that the system is currently accessing. Affects the speed of programs and the ability to multitask. 16-32 GB or more is recommended for video editing.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Cpu",
+    "info": "The central processing unit — the main computing component of the computer. Executes program instructions, controls the operation of all devices and determines the overall speed of the system. Modern CPUs have up to 16-32 cores.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Copilot",
+    "info": "A Microsoft AI assistant integrated into Windows and other products. Helps users write code, create texts, answer questions and perform tasks in the system via a chat interface.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Windows",
+    "info": "A family of operating systems from Microsoft, the most common OS for personal computers. The latest versions (Windows 10, 11) support modern games, work programs and cloud services.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Linux",
+    "info": "A family of open Unix-like operating systems. Used on servers, supercomputers and in development environments due to its stability, security and freeness. Popular distributions: Ubuntu, Debian, Fedora.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "MaCos",
+    "info": "An operating system for Mac computers from Apple. Optimized for working with Apple hardware (M1, M2 chips, M3). Widely used in design, video editing and music production.",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Video/photo Diaphragm",
+    "info": "A diaphragm is a mechanism in a camera lens that regulates the amount of light reaching the sensor. It affects the depth of field (background blur) and exposure of the frame. It is indicated by the f number (for example, f/1.8).",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Video/photo Iso",
+    "info": "The light sensitivity of the camera sensor. A low value (ISO 100) gives a clear image, a high one (ISO 3200+) allows you to shoot in the dark, but increases digital noise (graininess).",
+    "sectionTitle": "info-of-oll"
+  },
+  {
+    "title": "Bandlab",
+    "info": "A cloud-based platform for music creation and collaboration between musicians. Offers an online studio, tools for recording, mixing and mastering tracks, as well as a social network for artists.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Elevenlabs",
+    "info": "A platform for speech synthesis based on artificial intelligence. Generates a realistic voice with a given emotionality and intonation. Used for dubbing videos, audiobooks and creating virtual assistants.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "Adobe Podcast",
+    "info": "A web service from Adobe to improve the quality of audio recordings. Uses AI to automatically remove noise, normalize volume and enhance voice. Allows you to create podcasts with studio recording quality.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Zeabur",
+    "info": "A service for deploying and hosting web applications. Simplifies the process deployment, supports various programming languages ​​and automates infrastructure setup for developers.",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "IT Installing git",
+    "info": "The process of installing and configuring Git - a distributed version control system. It is used by developers to track code changes, collaborate on projects and store code in repositories (GitHub, GitLab).",
+    "sectionTitle": "site"
+  },
+  {
+    "title": "JavaScript Basics",
+    "info": "JavaScript is a high-level programming language. Syntax is the set of rules and constructs used to write a program.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Core Concepts and Script Setup",
+    "info": "A statement is an instruction, for example: a = b + 2;. An expression evaluates to a value; a literal is a value written directly in code.\n\nInclude a script with <script src=\"sc.js\"></script>. The defer attribute waits until HTML parsing is complete before executing the script. 'use strict'; enables strict mode. console.log() prints to the console.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Variables and Data Types",
+    "info": "A variable stores a value. let allows reassignment; const prevents reassignment of the variable; var is function-scoped rather than block-scoped. camelCase starts with a lowercase word and capitalizes each following word.\n\nCommon types: number, string, boolean. null is assigned explicitly; undefined usually means no value has been assigned. typeof determines a value's type.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Operators and Conversions",
+    "info": "In 2 + 2, + is the operator and the numbers are operands. Compound assignment: x += y means x = x + y; other forms include -=, *=, /=, %=.\n\nConcatenation joins strings: \"Hello, \" + name. Explicit conversion: String(5) → \"5\". Implicit conversion: \"5\" + 3 → \"53\". Template string: `Welcome ${name}!`.\n\nNumber(value) converts a value to a number (Number(true) → 1). Number.parseInt(\"5\", 10) returns the integer 5; Number.parseFloat(\"48.2\") returns 48.2.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Objects, Strings, and Math",
+    "info": "ObjectName.property is a property; ObjectName.method() is a method. String indexes start at 0: text[2] returns the third character. text.length gives the string length.\n\nString methods: .slice() returns part of a string; .toLowerCase() converts to lowercase; .toUpperCase() converts to uppercase; .includes() searches for a substring; .startsWith() and .endsWith() check the beginning and end; .indexOf() returns the index of a match; .trim() removes whitespace from the ends.\n\nMath.floor(num) rounds down; Math.ceil(num) rounds up; Math.round(num) rounds to the nearest integer; Math.max() and Math.min() return the largest and smallest value; Math.random() returns a number from 0 inclusive to 1 exclusive. num.toFixed(2) sets the number of decimal places and returns a string.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Functions and Conditionals",
+    "info": "function name(x) { body } declares a function with parameter x; name() calls it; return sends a value back.\n\nif (condition) { code } runs code when the condition is true. else provides an alternative; else if adds another condition. Ternary operator: condition ? valueIfTrue : valueIfFalse.\n\nswitch (value) { case option: ...; break; default: ...; } selects a branch; break exits the current branch.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "Logical Operators and Loops",
+    "info": "&& (AND) returns the first falsy value or the last value if all are truthy; || (OR) returns the first truthy value or the last value if all are falsy; ! (NOT) reverses a boolean value.\n\nwhile (condition) { body } repeats while the condition is true. do { body } while (condition); runs the body at least once. for (initialization; condition; step) repeats while the condition is true.\n\n++ increments and -- decrements by one. Prefix (++value) changes the value before it is used; postfix (value++) changes it after it is used.",
+    "sectionTitle": "JS"
+  },
+  {
+    "title": "exit",
+    "info": "Exits the current terminal or shell.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "pwd",
+    "info": "Shows the current location.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "ls",
+    "info": "Lists files and folders.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "cd",
+    "info": "Moves to a specified directory.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "cd ..",
+    "info": "Moves to the previous directory.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "cd ~",
+    "info": "Moves to the home directory.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "clear",
+    "info": "Clears the terminal output.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "cls",
+    "info": "Short form of clear.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "mkdir",
+    "info": "Creates a folder.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "rm",
+    "info": "Deletes a file.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "mv",
+    "info": "Moves or renames a file or folder.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "top",
+    "info": "Shows active processes in real time.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "uptime",
+    "info": "Shows how long the system has been running.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "ssh",
+    "info": "Connects to a remote server.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "ipconfig",
+    "info": "Shows additional network information.",
+    "sectionTitle": "terminal"
+  },
+  {
+    "title": "GitHub Profile and Private Contributions",
+    "info": "GitHub → Settings → Profile → Public Profile → enable “Include private contributions on my profile” to show private contribution activity on your profile. This does not make private repositories public or grant access to them.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "SSH Key and Authentication",
+    "info": "In Git Bash, create an SSH key: ssh-keygen -t rsa -b 4096 -C \"email@example.com\". Add the public key in GitHub → Settings → SSH and GPG keys.\n\nStart the agent: eval \"$(ssh-agent -s)\"\nAdd the key: ssh-add ~/.ssh/id_rsa",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Getting Started with Git",
+    "info": "git init — initialize a repository in the current folder.\ngit clone <url> — clone a repository.\n\ngit config --global user.name \"Your Name\" — set the commit author name.\ngit config --global user.email \"email@example.com\" — set the commit author email.\ngit config --list — view Git configuration.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Files and .gitignore",
+    "info": "Create a .gitignore file in the project root to exclude files from Git. For Node.js, add:\nnode_modules/\n\ngit status — check file status.\ngit add . — stage all changes; git add <file> — stage one file.\ngit reset <file> — unstage a file without deleting it.\ngit rm <file> — delete a file and stage its removal.\ngit mv <old> <new> — move or rename a file.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Committing and Publishing Changes",
+    "info": "git add . — stage all changes.\ngit commit -m \"Change description\" — create a commit.\ngit commit --amend — modify the latest commit.\ngit push — send commits to the remote repository.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Reviewing History and Updating",
+    "info": "git log — view commit history.\ngit show <commit> — view a commit’s changes.\ngit checkout <commit> — check out a commit in detached HEAD state.\ngit pull origin main — fetch and integrate the latest changes from the main branch.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Working with Branches",
+    "info": "git branch — list local branches.\ngit branch <new-feature> — create a branch.\ngit checkout <new-feature> — switch to a branch.\ngit checkout -b <new-feature> — create a branch and switch to it.\ngit merge <new-feature> — merge new-feature into the current branch.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "Publishing with GitHub Pages",
+    "info": "In the repository, open Settings → Pages. Under Build and deployment, choose Deploy from a branch, then select the main branch and the / (root) folder if the site files are in the repository root. Click Save.",
+    "sectionTitle": "Git & GitHub"
+  },
+  {
+    "title": "HTML — Markup Language",
+    "info": "HTML (HyperText Markup Language) is a markup language that defines the structure of a web page. An element is commonly written as <name>content</name>.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "Tags, Attributes, and Lists",
+    "info": "<p> — a paragraph of text.\n<h1> — the main page heading; it is typically used once.\n<img src=\"...\"> — an image.\n<ul><li>...</li></ul> — an unordered list.\n<ol><li>...</li></ol> — a numbered list.\n<br> — a line break.\n\nAttributes provide additional element settings, for example src, href, id, or target.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "Semantic Page Structure",
+    "info": "Semantic markup describes the purpose of parts of a page.\n<header> — introductory content for a page or section.\n<nav> — a block of navigation links.\n<main> — the page's primary, unique content.\n<section> — a thematic section of content.\n<footer> — footer content for a page or section.\n<address> — contact information.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "Links, Buttons, and Anchors",
+    "info": "<a href=\"https://example.com\">Link</a> creates a link. target=\"_blank\" opens it in a new tab.\n<a href=\"mailto:email@example.com\"> — a link for composing an email.\n<a href=\"tel:+10000000000\"> — a link for calling a phone number.\n<a href=\"files/guide.pdf\" download> — a link that downloads a file.\n\nAnchor navigation: href=\"#name\" links to an element with id=\"name\".\n<button type=\"button\"> — a button for an action on the page.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "Document, Metadata, and Paths",
+    "info": "<!DOCTYPE html> declares an HTML document.\n<html> contains the whole document.\n<head> contains metadata, for example <meta charset=\"UTF-8\"> for character encoding.\n<body> contains the visible page content.\n\nFile paths: ./ — the current folder; ../ — the parent folder; a path starting with / is relative to the site root.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "DevTools — Developer Tools",
+    "info": "Elements — inspect the DOM and CSS and edit elements and styles.\nSources — inspect page files, set breakpoints, step through code, and review changes.\nConsole — view messages and errors and run JavaScript, including console.log().\nNetwork — inspect requests, load timing, headers, and cookies; you can also check requests in mobile emulation.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "Responsive Design and Performance",
+    "info": "Responsive / Device Toolbar — check how a page looks at different screen sizes and device profiles.\nPerformance — analyze runtime performance and execution time.\nLighthouse — audit performance, accessibility, SEO, and best practices. PWA checks are available in Lighthouse audits when supported by the browser version.",
+    "sectionTitle": "HTML / DevTools"
+  },
+  {
+    "title": "CSS Basics",
+    "info": "CSS (Cascading Style Sheets) defines the presentation of HTML.\n\np { color: red; }\np is the selector, color is the property, and red is the value; together they form a CSS declaration.\n\nStyles can be inline, inside a <style> element, or external: <link rel=\"stylesheet\" href=\"path.css\">.\n\ncolor sets text color and background-color sets background color.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "CSS Colors",
+    "info": "rgb(red, green, blue) sets a color from 0 to 255 for each channel.\n\nHex colors use #AA3939; digits range from 0–9 and letters from A–F. 00 is the lowest value and ff is the highest.\n\nrgba(red, green, blue, alpha) adds transparency: 0 is fully transparent and 1 is fully opaque.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "CSS Selectors",
+    "info": "An element selector such as p styles every element with that tag.\n#id selects a unique element and should represent one unique purpose.\n.x is a class selector and is reusable across elements. <p class=\"name\"> assigns the name class.\n\nA child selector x > y, for example .menu > li { ... }, selects direct children. Nested elements below the parent are descendants.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "State Selectors and Pseudo-classes",
+    "info": "State selectors target interactive element states: x:state.\n\n:hover activates when the pointer is over an element.\n:active activates while an element is being pressed or activated.\n:focus applies while an element has keyboard or pointer focus.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Cascade and Specificity",
+    "info": "The cascade determines which declaration wins for a property. Specificity generally increases from element x, to class .x, to ID #x, and then to an inline style attribute style=\"\".\n\nWith equal specificity, the declaration that appears later or is closer to the element wins. !important increases specificity but is usually discouraged.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Inheritance and Fonts",
+    "info": "Some properties inherit from parent elements. For example, setting color: green on a parent makes children inherit the same color. color: inherit explicitly requests inheritance. currentColor uses the element's current text color.\n\nfont-family defines text fonts. Set it on body and provide a fallback list ending with a generic font family.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Fonts and Text",
+    "info": "font-size controls text size and is commonly 16px by default. font-weight controls thickness from 100 to 900; normal is 400 and bold is 700. font-style selects normal or italic-style text.\n\ntext-decoration accepts none, underline, line-through, and overline. text-transform accepts none, uppercase, lowercase, or capitalize. text-align aligns text left, right, center, or justify.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Spacing, Shadows, and Box Model",
+    "info": "line-height sets line spacing. With font-size: 16px and line-height: 24px, the ratio is 1.5. letter-spacing sets spacing between characters, and text-indent indents the first line.\n\ntext-shadow sets a text shadow color and X/Y offsets with blur. <span> is an inline container for text. list-style-type: none removes list markers.\n\nThe box model progresses inward as margin → border → padding → content.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Flexbox and Pseudo-classes",
+    "info": "flex-grow determines how elements proportionally share available space. flex-shrink determines how elements shrink. align-self overrides align-items for one element, while order changes visual position without changing HTML.\n\n:first-child targets the first child, :last-child targets the last. :not() selects elements that do not match the supplied selector.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Backgrounds and Gradients",
+    "info": "background-image: url(path); adds a background image. background-repeat supports repeat, repeat-x, repeat-y, or no-repeat. background-position sets position, and background-size supports auto, px, cover, or contain.\n\ncover crops excess space to fill the area; contain fits the full image while allowing empty space.\n\nlinear-gradient accepts directions: to top, to right, to bottom, to left, or a degree angle.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Shadows, SVG, and Pseudo-elements",
+    "info": "box-shadow accepts X and Y offsets, blur, spread, and color. Add inset for an inner shadow. By default, positive X offset shifts right and negative shifts left; positive Y shifts down and negative shifts up.\n\n<svg> adds vector graphics. fill sets the fill color. <use href=\"path.svg#symbol-id\"> references an SVG symbol from a sprite.\n\n::before and ::after add decorative elements before and after content.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Positioning and Pseudo-elements",
+    "info": "position controls placement: static, relative, absolute, fixed, or sticky. relative offsets an element from its normal position; sticky keeps it within a container while scrolling. z-index controls stacking on the Z axis.\n\n::before inserts a pseudo-element before content and ::after after it. :hover changes styles while a pointer is over an element.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Transitions",
+    "info": "transition-property selects properties to animate, transition-duration sets the time as 2s or 2000ms, and transition-delay sets the wait before starting.\n\ntransition-timing-function controls motion: ease — slow/fast/slow; linear — constant; ease-in — slow/fast; ease-out — fast/slow; ease-in-out — slow/fast/slow. The transition shorthand combines these values.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Transforms and the Start of Forms",
+    "info": "transform changes scale, rotation, movement, or skew. scale(1.25) enlarges an element and 0.75 reduces it. rotate(45deg) rotates clockwise; a negative angle rotates counterclockwise. 0.5turn is half a turn.\n\ntranslateX(), translateY(), and translate(x, y) move elements; scaleX()/scaleY() scale individual axes; skewX(), skewY(), and skew() distort them.\n\n<form> contains controls, <input> accepts data, type and name define its behavior and data name, and <label> labels a field; for associates a label with an input ID.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Form Fields and States",
+    "info": "<textarea> creates a multiline field. <select> creates a dropdown, <option> defines an option and value, and <optgroup> groups options. <fieldset> groups fields and <legend> names the group.\n\nplaceholder adds hint text; ::placeholder styles it, and :placeholder-shown applies styles while the hint is visible. autofocus sets initial focus, while :focus-within styles a container with focused descendants.\n\nTypes include email, password, tel, number, date, time, and datetime-local. minlength and maxlength limit text length. required makes a field mandatory and disabled makes it inactive.",
+    "sectionTitle": "CSS"
+  },
+  {
+    "title": "Radio, Checkbox, and Responsive Media",
+    "info": "type=\"radio\" creates a radio button, value stores the submitted data, and type=\"checkbox\" creates a checkbox. :checked styles checked controls. required makes a field mandatory and disabled makes it inactive.\n\nA responsive layout smoothly adapts to screen changes, while adaptive layout switches at defined breakpoints.\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> enables correct mobile scaling. @media() defines media queries. min-width is at least the value and max-width is no more than the value.\n\n<img srcset=\"1x p.png 1x, 2x p.png 2x\" src=\"p.png\"> chooses an image for screen density.",
+    "sectionTitle": "CSS"
+  }
 ]
