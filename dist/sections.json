@@ -8,6 +8,7 @@
   { "title": "info-of-oll", "image": "images/info-of-oll.svg" },
   { "title": "site", "image": "images/online-social-media.png" },
   { "title": "JS", "image": "images/javascript.svg" },
-  { "title": "terminal", "image": "images/terminal.svg" }
+  { "title": "terminal", "image": "images/terminal.svg" },
+  { "title": "Git & GitHub", "image": "images/git-github.svg" }
 ]
 

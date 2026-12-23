@@ -290,5 +290,45 @@
   "title": "ipconfig",
   "info": "Shows additional network information.",
   "sectionTitle": "terminal"
+},
+{
+  "title": "GitHub Profile and Private Contributions",
+  "info": "GitHub → Settings → Profile → Public Profile → enable “Include private contributions on my profile” to show private contribution activity on your profile. This does not make private repositories public or grant access to them.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "SSH Key and Authentication",
+  "info": "In Git Bash, create an SSH key: ssh-keygen -t rsa -b 4096 -C \"email@example.com\". Add the public key in GitHub → Settings → SSH and GPG keys.\n\nStart the agent: eval \"$(ssh-agent -s)\"\nAdd the key: ssh-add ~/.ssh/id_rsa",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Getting Started with Git",
+  "info": "git init — initialize a repository in the current folder.\ngit clone <url> — clone a repository.\n\ngit config --global user.name \"Your Name\" — set the commit author name.\ngit config --global user.email \"email@example.com\" — set the commit author email.\ngit config --list — view Git configuration.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Files and .gitignore",
+  "info": "Create a .gitignore file in the project root to exclude files from Git. For Node.js, add:\nnode_modules/\n\ngit status — check file status.\ngit add . — stage all changes; git add <file> — stage one file.\ngit reset <file> — unstage a file without deleting it.\ngit rm <file> — delete a file and stage its removal.\ngit mv <old> <new> — move or rename a file.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Committing and Publishing Changes",
+  "info": "git add . — stage all changes.\ngit commit -m \"Change description\" — create a commit.\ngit commit --amend — modify the latest commit.\ngit push — send commits to the remote repository.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Reviewing History and Updating",
+  "info": "git log — view commit history.\ngit show <commit> — view a commit’s changes.\ngit checkout <commit> — check out a commit in detached HEAD state.\ngit pull origin main — fetch and integrate the latest changes from the main branch.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Working with Branches",
+  "info": "git branch — list local branches.\ngit branch <new-feature> — create a branch.\ngit checkout <new-feature> — switch to a branch.\ngit checkout -b <new-feature> — create a branch and switch to it.\ngit merge <new-feature> — merge new-feature into the current branch.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Publishing with GitHub Pages",
+  "info": "In the repository, open Settings → Pages. Under Build and deployment, choose Deploy from a branch, then select the main branch and the / (root) folder if the site files are in the repository root. Click Save.",
+  "sectionTitle": "Git & GitHub"
 }
 ]

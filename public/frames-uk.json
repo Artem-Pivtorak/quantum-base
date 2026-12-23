@@ -294,5 +294,45 @@
   "title": "ipconfig",
   "info": "Показує додаткову мережеву інформацію.",
   "sectionTitle": "terminal"
+},
+{
+  "title": "Профіль GitHub і приватні внески",
+  "info": "GitHub → Settings → Profile → Public Profile → увімкніть «Include private contributions on my profile», щоб показувати активність приватних внесків у профілі. Це не відкриває приватні репозиторії й не надає до них доступу.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "SSH-ключ і підключення",
+  "info": "У Git Bash створіть SSH-ключ: ssh-keygen -t rsa -b 4096 -C \"email@example.com\". Додайте публічний ключ до GitHub → Settings → SSH and GPG keys.\n\nЗапустіть агент: eval \"$(ssh-agent -s)\"\nДодайте ключ: ssh-add ~/.ssh/id_rsa",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Початок роботи з Git",
+  "info": "git init — ініціалізувати репозиторій у поточній папці.\ngit clone <url> — клонувати репозиторій.\n\ngit config --global user.name \"Ваше ім’я\" — задати ім’я автора комітів.\ngit config --global user.email \"email@example.com\" — задати email автора комітів.\ngit config --list — переглянути налаштування Git.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Файли та .gitignore",
+  "info": "Створіть файл .gitignore у корені проєкту, щоб Git ігнорував непотрібні файли. Для Node.js додайте рядок:\nnode_modules/\n\ngit status — переглянути стан файлів.\ngit add . — додати всі зміни до індексу; git add <file> — додати один файл.\ngit reset <file> — прибрати файл з індексу, не видаляючи його.\ngit rm <file> — видалити файл і позначити видалення для Git.\ngit mv <old> <new> — перемістити або перейменувати файл.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Фіксація змін і публікація",
+  "info": "git add . — підготувати всі зміни.\ngit commit -m \"Опис змін\" — створити коміт.\ngit commit --amend — змінити останній коміт.\ngit push — надіслати коміти до віддаленого репозиторію.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Перегляд історії та оновлення",
+  "info": "git log — переглянути історію комітів.\ngit show <commit> — переглянути зміни коміту.\ngit checkout <commit> — перейти до коміту в режимі detached HEAD.\ngit pull origin main — отримати й об’єднати останні зміни з гілки main.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Робота з гілками",
+  "info": "git branch — показати локальні гілки.\ngit branch <new-feature> — створити гілку.\ngit checkout <new-feature> — перейти в гілку.\ngit checkout -b <new-feature> — створити гілку й одразу перейти в неї.\ngit merge <new-feature> — об’єднати гілку new-feature з поточною.",
+  "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "Публікація через GitHub Pages",
+  "info": "У репозиторії відкрийте Settings → Pages. У розділі Build and deployment виберіть Deploy from a branch, потім гілку main і папку / (root), якщо сайт зберігається в корені репозиторію. Натисніть Save.",
+  "sectionTitle": "Git & GitHub"
 }
 ]
