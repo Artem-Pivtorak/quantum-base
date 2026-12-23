@@ -330,5 +330,40 @@
   "title": "Publishing with GitHub Pages",
   "info": "In the repository, open Settings → Pages. Under Build and deployment, choose Deploy from a branch, then select the main branch and the / (root) folder if the site files are in the repository root. Click Save.",
   "sectionTitle": "Git & GitHub"
+},
+{
+  "title": "HTML — Markup Language",
+  "info": "HTML (HyperText Markup Language) is a markup language that defines the structure of a web page. An element is commonly written as <name>content</name>.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "Tags, Attributes, and Lists",
+  "info": "<p> — a paragraph of text.\n<h1> — the main page heading; it is typically used once.\n<img src=\"...\"> — an image.\n<ul><li>...</li></ul> — an unordered list.\n<ol><li>...</li></ol> — a numbered list.\n<br> — a line break.\n\nAttributes provide additional element settings, for example src, href, id, or target.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "Semantic Page Structure",
+  "info": "Semantic markup describes the purpose of parts of a page.\n<header> — introductory content for a page or section.\n<nav> — a block of navigation links.\n<main> — the page's primary, unique content.\n<section> — a thematic section of content.\n<footer> — footer content for a page or section.\n<address> — contact information.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "Links, Buttons, and Anchors",
+  "info": "<a href=\"https://example.com\">Link</a> creates a link. target=\"_blank\" opens it in a new tab.\n<a href=\"mailto:email@example.com\"> — a link for composing an email.\n<a href=\"tel:+10000000000\"> — a link for calling a phone number.\n<a href=\"files/guide.pdf\" download> — a link that downloads a file.\n\nAnchor navigation: href=\"#name\" links to an element with id=\"name\".\n<button type=\"button\"> — a button for an action on the page.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "Document, Metadata, and Paths",
+  "info": "<!DOCTYPE html> declares an HTML document.\n<html> contains the whole document.\n<head> contains metadata, for example <meta charset=\"UTF-8\"> for character encoding.\n<body> contains the visible page content.\n\nFile paths: ./ — the current folder; ../ — the parent folder; a path starting with / is relative to the site root.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "DevTools — Developer Tools",
+  "info": "Elements — inspect the DOM and CSS and edit elements and styles.\nSources — inspect page files, set breakpoints, step through code, and review changes.\nConsole — view messages and errors and run JavaScript, including console.log().\nNetwork — inspect requests, load timing, headers, and cookies; you can also check requests in mobile emulation.",
+  "sectionTitle": "HTML / DevTools"
+},
+{
+  "title": "Responsive Design and Performance",
+  "info": "Responsive / Device Toolbar — check how a page looks at different screen sizes and device profiles.\nPerformance — analyze runtime performance and execution time.\nLighthouse — audit performance, accessibility, SEO, and best practices. PWA checks are available in Lighthouse audits when supported by the browser version.",
+  "sectionTitle": "HTML / DevTools"
 }
 ]
