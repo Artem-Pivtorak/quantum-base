@@ -10,6 +10,7 @@
   { "title": "JS", "image": "images/javascript.svg" },
   { "title": "terminal", "image": "images/terminal.svg" },
   { "title": "Git & GitHub", "image": "images/git-github.svg" },
-  { "title": "HTML / DevTools", "image": "images/html-devtools.svg" }
+  { "title": "HTML / DevTools", "image": "images/html-devtools.svg" },
+  { "title": "CSS", "image": "images/css.svg" }
 ]
 
