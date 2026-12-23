@@ -219,5 +219,80 @@
   "title": "Логічні оператори й цикли",
   "info": "&& (І) повертає перше хибне значення або останнє, якщо всі істинні; || (АБО) повертає перше істинне або останнє, якщо всі хибні; ! (НЕ) інвертує логічне значення.\n\nwhile (умова) { тіло } повторює код, поки умова істинна. do { тіло } while (умова); виконує тіло щонайменше один раз. for (ініціалізація; умова; крок) повторює тіло, доки умова істинна.\n\n++ збільшує, а -- зменшує значення на одиницю. Префіксна форма (++value) змінює значення до використання; постфіксна (value++) — після використання.",
   "sectionTitle": "JS"
+},
+{
+  "title": "exit",
+  "info": "Вихід із поточного термінала або оболонки.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "pwd",
+  "info": "Показує поточне розташування.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ls",
+  "info": "Показує список файлів і папок.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd",
+  "info": "Переміщення в указану директорію.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd ..",
+  "info": "Перехід у попередню директорію.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd ~",
+  "info": "Перехід у домашню директорію.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "clear",
+  "info": "Очищує вивід термінала.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cls",
+  "info": "Коротко для clear.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "mkdir",
+  "info": "Створює нову папку.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "rm",
+  "info": "Видаляє файл.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "mv",
+  "info": "Переміщує або перейменовує файл чи папку.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "top",
+  "info": "Показує активні процеси в реальному часі.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "uptime",
+  "info": "Показує час роботи системи.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ssh",
+  "info": "Підключення до віддаленого сервера.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ipconfig",
+  "info": "Показує додаткову мережеву інформацію.",
+  "sectionTitle": "terminal"
 }
 ]

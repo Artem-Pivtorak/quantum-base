@@ -7,6 +7,7 @@
   { "title": "after-effects", "image": "images/adobe-after-effects.png" },
   { "title": "info-of-oll", "image": "images/info-of-oll.svg" },
   { "title": "site", "image": "images/online-social-media.png" },
-  { "title": "JS", "image": "images/javascript.svg" }
+  { "title": "JS", "image": "images/javascript.svg" },
+  { "title": "terminal", "image": "images/terminal.svg" }
 ]
 

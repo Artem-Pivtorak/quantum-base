@@ -215,5 +215,80 @@
   "title": "Logical Operators and Loops",
   "info": "&& (AND) returns the first falsy value or the last value if all are truthy; || (OR) returns the first truthy value or the last value if all are falsy; ! (NOT) reverses a boolean value.\n\nwhile (condition) { body } repeats while the condition is true. do { body } while (condition); runs the body at least once. for (initialization; condition; step) repeats while the condition is true.\n\n++ increments and -- decrements by one. Prefix (++value) changes the value before it is used; postfix (value++) changes it after it is used.",
   "sectionTitle": "JS"
+},
+{
+  "title": "exit",
+  "info": "Exits the current terminal or shell.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "pwd",
+  "info": "Shows the current location.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ls",
+  "info": "Lists files and folders.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd",
+  "info": "Moves to a specified directory.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd ..",
+  "info": "Moves to the previous directory.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cd ~",
+  "info": "Moves to the home directory.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "clear",
+  "info": "Clears the terminal output.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "cls",
+  "info": "Short form of clear.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "mkdir",
+  "info": "Creates a folder.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "rm",
+  "info": "Deletes a file.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "mv",
+  "info": "Moves or renames a file or folder.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "top",
+  "info": "Shows active processes in real time.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "uptime",
+  "info": "Shows how long the system has been running.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ssh",
+  "info": "Connects to a remote server.",
+  "sectionTitle": "terminal"
+},
+{
+  "title": "ipconfig",
+  "info": "Shows additional network information.",
+  "sectionTitle": "terminal"
 }
 ]
