@@ -1,133 +1,136 @@
 .container {
   display: flex;
   height: 100%;
-  min-height: calc(100vh - 60px);
+  min-height: 0;
   position: relative;
-  background-color: #000;
+  background: transparent;
   overflow: hidden;
-}
-
-.circlesBackground {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.circle {
-  position: absolute;
-  border-radius: 50%;
-  animation: float 20s infinite ease-in-out;
-}
-
-@keyframes float {
-  0% { transform: translate(0, 0) scale(1); }
-  25% { transform: translate(100px, -50px) scale(1.2); }
-  50% { transform: translate(200px, 50px) scale(0.8); }
-  75% { transform: translate(50px, 150px) scale(1.1); }
-  100% { transform: translate(0, 0) scale(1); }
 }
 
 .main {
   flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  min-height: 0;  /* критично для flex-елементів */
-  padding: 20px;
+  min-height: 0;
+  padding: 54px 40px 28px;
   overflow: hidden;
   position: relative;
   z-index: 1;
-  color: white;
+  color: #f4f1ff;
+}
+
+.pageHeader {
+  margin: 8px 0 34px;
+  padding-right: 170px;
+}
+
+.title {
+  color: #f8f6ff;
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.18;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #aaa5c5;
+  font-size: 1.08rem;
+  letter-spacing: 0.005em;
+}
+
+.searchContainer {
+  position: relative;
+  display: flex;
+  flex-shrink: 0;
+  margin-bottom: 25px;
+}
+
+.searchInput {
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 22px 14px 58px;
+  border: 1px solid rgba(155, 129, 255, 0.43);
+  border-radius: 17px;
+  background: rgba(28, 25, 48, 0.82);
+  color: #f6f3ff;
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.03), 0 12px 32px rgba(0, 0, 0, 0.12);
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.searchInput:focus {
+  border-color: #a183ff;
+  background: rgba(32, 27, 55, 0.96);
+  box-shadow: 0 0 0 3px rgba(129, 87, 255, 0.13), 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+.searchInput::placeholder {
+  color: #aaa5c4;
+  opacity: 1;
+}
+
+.searchContainer::before {
+  content: '⌕';
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 19px;
+  color: #ad91ff;
+  font-size: 2rem;
+  line-height: 1;
+  transform: translateY(-55%);
+  pointer-events: none;
 }
 
 .listContainer {
   flex: 1;
   overflow-y: auto;
   min-height: 0;
-  padding-right: 5px;
+  padding-right: 4px;
   scroll-behavior: smooth;
 }
 
-/* Інші стилі залишаються */
-
-/* На мобільних зменшуємо відступи */
-@media (max-width: 768px) {
-  .main {
-    padding: 10px;
-  }
-}
-
-
-/* Заголовок */
-.title {
-  font-family: 'Orbitron', sans-serif; /* технологічний шрифт */
-  font-weight: 900;
-  font-size: 4rem;
-  text-align: center;
-  margin: 10px 0px 50px 0;
-  text-transform: uppercase;
-  letter-spacing: 5px;
-  color: white;
-  text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 40px #ff00ff, 0 0 80px #ff00ff; /* неон фіолетовий */
-}
-
-/* Контейнер пошуку */
-.searchContainer {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 15px; /* відступ перед списком */
-}
-
-/* Поле пошуку */
-.searchInput {
-  width: 80%;
-  max-width: 600px;
-  padding: 15px 25px;
-  font-size: 1.5rem;
-  border: 3px solid #ff66ff;
-  border-radius: 50px;
-  background: #222;
-  color: #aaa;
-  box-shadow: inset 0 0 20px rgba(0,0,0,0.8), 0 0 20px #ff66ff;
-  outline: none;
-  transition: box-shadow 0.3s;
-}
-
-.searchInput:focus {
-  box-shadow: inset 0 0 20px rgba(0,0,0,0.8), 0 0 40px #ff66ff;
-}
-
-
-
-/* Стилізація скролбару (для краси) */
 .listContainer::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 
 .listContainer::-webkit-scrollbar-track {
-  background: rgba(255,255,255,0.05);
-  border-radius: 10px;
+  background: transparent;
 }
 
 .listContainer::-webkit-scrollbar-thumb {
-  background: rgba(255,102,255,0.5);
-  border-radius: 10px;
+  background: rgba(139, 112, 232, 0.44);
+  border-radius: 999px;
 }
 
-.listContainer::-webkit-scrollbar-thumb:hover {
-  background: rgba(255,102,255,0.8);
-}
+@media (max-width: 768px) {
+  .main {
+    padding: 76px 20px 20px;
+  }
 
-.searchInput::placeholder {
-  color: #666;
-  font-style: italic;
-}
+  .pageHeader {
+    margin: 8px 0 24px;
+    padding-right: 0;
+  }
 
-/* Список фреймів */
-.frameList {
-  position: relative;
-  z-index: 1;
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    max-width: 28rem;
+    font-size: 0.95rem;
+  }
+
+  .searchContainer {
+    margin-bottom: 18px;
+  }
+
+  .searchInput {
+    min-height: 52px;
+  }
 }

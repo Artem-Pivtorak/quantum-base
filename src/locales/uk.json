@@ -1,6 +1,9 @@
 {
-  "title": "КВАНТОВІ ДАННІ",
-  "searchPlaceholder": "Пошук",
+  "title": "Вітаємо у Quantum Base",
+  "subtitle": "Ваш особистий простір знань — усе важливе завжди під рукою.",
+  "brandTagline": "Ваші знання. Упорядковано.",
+  "connected": "Онлайн",
+  "searchPlaceholder": "Пошук у ваших знаннях...",
   "allKnowledge": "Всі знання",
   "noInfo": "немає інформації",
   "readMore": "Читати далі",

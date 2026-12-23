@@ -2,7 +2,7 @@ import React, { useRef, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import css from './Frame.module.css';
 
-const Frame = ({ data }) => {
+const Frame = ({ data, sectionImage }) => {
   const { t } = useTranslation();
   const [expanded, setExpanded] = useState(false);
   const [isTruncated, setIsTruncated] = useState(false);
@@ -27,18 +27,26 @@ const Frame = ({ data }) => {
 
   return (
     <div ref={frameRef} className={css.frame} onMouseMove={handleMouseMove}>
-      <h3 className={css.title}>{data.title}</h3>
-      <div
-        ref={textRef}
-        className={`${css.info} ${!expanded ? css.truncate : ''}`}
-      >
-        {data.info}
+      <div className={css.icon} aria-hidden="true">
+      {sectionImage?.startsWith('images/')
+        ? <img src={`${import.meta.env.BASE_URL}${sectionImage}`} alt="" />
+        : sectionImage || data.title.trim().charAt(0).toUpperCase()}
       </div>
-      {isTruncated && (
-        <button onClick={() => setExpanded(!expanded)} className={css.toggleButton}>
-          {expanded ? t('showLess') : t('readMore')}
-        </button>
-      )}
+      <div className={css.content}>
+        <h3 className={css.title}>{data.title}</h3>
+        <span className={css.category}>{data.sectionTitle || t('allKnowledge')}</span>
+        <div
+          ref={textRef}
+          className={`${css.info} ${!expanded ? css.truncate : ''}`}
+        >
+          {data.info}
+        </div>
+        {isTruncated && (
+          <button onClick={() => setExpanded(!expanded)} className={css.toggleButton}>
+            {expanded ? t('showLess') : t('readMore')}
+          </button>
+        )}
+      </div>
     </div>
   );
 };

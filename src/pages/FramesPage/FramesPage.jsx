@@ -11,7 +11,6 @@ import css from './FramesPage.module.css';
 export default function FramesPage() {
   const dispatch = useDispatch();
   const { i18n, t } = useTranslation();
-  const [circles, setCircles] = useState([]);
   const [currentLang, setCurrentLang] = useState(i18n.language.startsWith('uk') ? 'uk' : 'en');
 
   // Відстежуємо зміну мови
@@ -21,33 +20,6 @@ export default function FramesPage() {
       setCurrentLang(lang);
     }
   }, [i18n.language, currentLang]);
-
-  // Генерація фонових кружечків
-  useEffect(() => {
-    const newCircles = [];
-    for (let i = 0; i < 30; i++) {
-      const size = Math.random() * 60 + 20;
-      const left = Math.random() * 100;
-      const top = Math.random() * 100;
-      const delay = Math.random() * 10;
-      const duration = Math.random() * 20 + 15;
-      const opacity = Math.random() * 0.5 + 0.3;
-      newCircles.push({
-        id: i,
-        style: {
-          width: size,
-          height: size,
-          left: left + '%',
-          top: top + '%',
-          animationDelay: delay + 's',
-          animationDuration: duration + 's',
-          background: `rgba(255, 255, 255, ${opacity})`,
-          boxShadow: `0 0 ${size/2}px rgba(255, 255, 255, 0.5), 0 0 ${size}px rgba(255, 255, 255, 0.3)`,
-        },
-      });
-    }
-    setCircles(newCircles);
-  }, []);
 
   // Завантаження розділів і оновлення збереженого списку
   useEffect(() => {
@@ -82,14 +54,12 @@ export default function FramesPage() {
 
   return (
     <div className={css.container}>
-      <div className={css.circlesBackground}>
-        {circles.map(circle => (
-          <div key={circle.id} className={css.circle} style={circle.style} />
-        ))}
-      </div>
       <SectionsSidebar />
       <div className={css.main}>
-        <h1 className={css.title}>{t('title')}</h1>
+        <header className={css.pageHeader}>
+          <h1 className={css.title}>{t('title')}</h1>
+          <p className={css.subtitle}>{t('subtitle')}</p>
+        </header>
         <div className={css.searchContainer}>
           <Filter className={css.searchInput} placeholder={t('searchPlaceholder')} />
         </div>

@@ -1,6 +1,9 @@
 {
-  "title": "QUANTUM BASE",
-  "searchPlaceholder": "Search",
+  "title": "Welcome to Quantum Base",
+  "subtitle": "Your personal knowledge hub, always at hand.",
+  "brandTagline": "Your knowledge. Organized.",
+  "connected": "Online",
+  "searchPlaceholder": "Search your knowledge...",
   "allKnowledge": "All knowledge",
   "noInfo": "no info",
   "readMore": "more",

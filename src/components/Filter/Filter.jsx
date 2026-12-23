@@ -13,6 +13,7 @@ const Filter = ({ className, placeholder }) => {
     <input
       type="text"
       placeholder={placeholder || t('searchPlaceholder')}
+      aria-label={placeholder || t('searchPlaceholder')}
       value={filter}
       onChange={(e) => dispatch(setFilter(e.target.value))}
       className={className}

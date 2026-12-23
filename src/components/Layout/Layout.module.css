@@ -1,12 +1,16 @@
 .layout {
   display: flex;
-  flex-direction: column;
-  height: 100vh;
+  min-height: 100vh;
+  height: 100dvh;
   overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% -12%, rgba(116, 62, 255, 0.2), transparent 34rem),
+    #090812;
 }
 
 .main {
   flex: 1;
+  min-width: 0;
   overflow: hidden;
   display: flex;
   flex-direction: column;
